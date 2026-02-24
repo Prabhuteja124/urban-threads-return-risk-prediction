@@ -1,0 +1,12 @@
+{
+  "selection_metric": "cv_auc_mean",
+  "selected_stage": "tuned",
+  "final_model_name": "RandomForest_Tuned",
+  "final_model_path": "models\\final_model.pkl",
+  "baseline_best_cv_auc": 0.7962126079817234,
+  "tuned_best_cv_auc": 0.803313968015992,
+  "baseline_best_test_auc": 0.8388888888888889,
+  "tuned_best_test_auc": 0.837037037037037,
+  "tuned_improvement_pct": -0.22075055187638334,
+  "recommended_threshold": 0.38
+}

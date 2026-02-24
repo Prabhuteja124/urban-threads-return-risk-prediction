@@ -1,0 +1,10 @@
+{
+  "rows": 327,
+  "columns": 52,
+  "numeric_columns": 30,
+  "categorical_columns": 21,
+  "missing_values": 0,
+  "target_rate_pct": 55.05,
+  "target_0_count": 147,
+  "target_1_count": 180
+}

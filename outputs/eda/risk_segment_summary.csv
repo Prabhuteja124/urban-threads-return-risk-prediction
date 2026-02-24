@@ -1,0 +1,9 @@
+segment,count,return_rate_pct
+high_value_order,80,86.25
+cod_payment,45,84.44
+heavy_discount,38,76.32
+new_customer,323,55.42
+non_heavy_discount,289,52.25
+non_cod_payment,282,50.35
+non_high_value_order,247,44.94
+returning_customer,4,25.0

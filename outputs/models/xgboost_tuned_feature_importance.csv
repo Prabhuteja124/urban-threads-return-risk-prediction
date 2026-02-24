@@ -1,0 +1,65 @@
+feature,importance
+scale_numeric__is_high_value_order,0.07190828
+scale_numeric__is_cod_payment,0.059692286
+log_numeric__unit_price,0.05603591
+log_numeric__order_total,0.0543407
+cat_ohe__order_source_Website,0.04931075
+scale_numeric__is_instagram_source,0.04369231
+cat_ohe__payment_method_COD,0.040832605
+log_numeric__category_order_count,0.03901391
+cat_ohe__product_category_Tops,0.03168909
+log_numeric__payment_order_count,0.030727355
+bool_to_int__order_total_mismatch_flag,0.029147733
+scale_numeric__category_avg_price,0.028408956
+cat_ohe__shipping_state_Gujarat,0.0266834
+cat_ohe__shipping_state_Maharashtra,0.025741214
+log_numeric__customer_total_spent,0.025732053
+cat_ohe__order_source_Instagram Shop,0.025520334
+scale_numeric__discount_percent,0.025445426
+log_numeric__discount_amount,0.02413849
+cat_ohe__discount_code_Dec20,0.02294119
+cat_ohe__product_category_Bottoms,0.022071881
+scale_numeric__is_weekend,0.020366687
+log_numeric__quantity,0.020178812
+scale_numeric__day_of_week,0.019994482
+cat_ohe__shipping_state_Uttar Pradesh,0.019736718
+cat_ohe__product_category_Dresses,0.019369707
+cat_ohe__payment_method_Credit Card,0.01844041
+scale_numeric__week_number,0.01816454
+cat_ohe__customer_type_New,0.016962836
+cat_ohe__payment_method_Wallet,0.016478356
+scale_numeric__month,0.015690835
+cat_ohe__warehouse_origin_Delhi,0.015204734
+cat_ohe__payment_method_UPI,0.014860004
+cat_ohe__payment_method_Debit Card,0.014125564
+cat_ohe__warehouse_origin_Bangalore,0.012095523
+cat_ohe__customer_type_Returning,0.0113175
+cat_ohe__warehouse_origin_Mumbai,0.009056
+cat_ohe__order_source_Mobile App,0.0048834174
+cat_ohe__shipping_state_Ladakh,0.0
+cat_ohe__shipping_state_Uttarakhand,0.0
+scale_numeric__is_heavy_discount,0.0
+cat_ohe__shipping_state_Telangana,0.0
+cat_ohe__shipping_state_Tamil Nadu,0.0
+cat_ohe__shipping_state_Rajasthan,0.0
+cat_ohe__shipping_state_West Bengal,0.0
+cat_ohe__shipping_state_Punjab,0.0
+cat_ohe__shipping_state_Meghalaya,0.0
+scale_numeric__customer_order_count,0.0
+cat_ohe__shipping_state_Madhya Pradesh,0.0
+cat_ohe__discount_code_DIWALI40,0.0
+cat_ohe__shipping_state_Kerala,0.0
+cat_ohe__shipping_state_Karnataka,0.0
+cat_ohe__shipping_state_Jammu & Kashmir,0.0
+cat_ohe__discount_code_DIWALI20,0.0
+cat_ohe__shipping_state_Haryana,0.0
+cat_ohe__shipping_state_Goa,0.0
+cat_ohe__shipping_state_Delhi,0.0
+cat_ohe__shipping_state_Bihar,0.0
+cat_ohe__shipping_state_Andhra Pradesh,0.0
+cat_ohe__product_category_Accessories,0.0
+cat_ohe__product_category_Outerwear,0.0
+cat_ohe__discount_code_Nov15,0.0
+cat_ohe__discount_code_FLAT10,0.0
+cat_ohe__discount_code_FIRST15,0.0
+cat_ohe__shipping_state_Himachal Pradesh,0.0

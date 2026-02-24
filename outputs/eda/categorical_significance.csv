@@ -1,0 +1,11 @@
+feature,chi2,p_value,significant
+product_category,53.1487,0.0,True
+payment_method,39.8737,0.0,True
+order_source,14.5125,0.000706,True
+discount_code,12.5167,0.028354,True
+customer_type,4.2368,0.039556,True
+shipping_city,45.2692,0.19453,False
+shipping_state,22.9747,0.345331,False
+warehouse_origin,0.0281,0.986029,False
+order_date,41.6944,0.999998,False
+order_date_parsed,41.6944,0.999998,False

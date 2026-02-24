@@ -1,0 +1,65 @@
+feature,category,count,pct
+order_date,2024-10-29,6,1.83
+order_date,2024-10-30,5,1.53
+order_date,2024-12-10,5,1.53
+order_date,2024-10-10,5,1.53
+order_date,2024-10-23,4,1.22
+order_date,2024-12-18,4,1.22
+order_date,2024-10-06,4,1.22
+order_date,2024-10-31,4,1.22
+order_date,2024-12-22,4,1.22
+order_date,2024-10-04,4,1.22
+customer_type,New,252,77.06
+customer_type,Returning,75,22.94
+product_category,Tops,67,20.49
+product_category,Dresses,66,20.18
+product_category,Accessories,65,19.88
+product_category,Outerwear,65,19.88
+product_category,Bottoms,64,19.57
+discount_code,Dec20,237,72.48
+discount_code,DIWALI40,38,11.62
+discount_code,Nov15,19,5.81
+discount_code,DIWALI20,15,4.59
+discount_code,FIRST15,9,2.75
+discount_code,FLAT10,9,2.75
+payment_method,Credit Card,88,26.91
+payment_method,UPI,82,25.08
+payment_method,Debit Card,60,18.35
+payment_method,Wallet,52,15.9
+payment_method,COD,45,13.76
+order_source,Website,114,34.86
+order_source,Mobile App,108,33.03
+order_source,Instagram Shop,105,32.11
+shipping_city,Mumbai,27,8.26
+shipping_city,Delhi,25,7.65
+shipping_city,Lucknow,13,3.98
+shipping_city,Jaipur,13,3.98
+shipping_city,Bangalore,13,3.98
+shipping_city,Noida,12,3.67
+shipping_city,Ahmedabad,12,3.67
+shipping_city,Surat,12,3.67
+shipping_city,Thiruvananthapuram,11,3.36
+shipping_city,Pune,11,3.36
+shipping_state,Maharashtra,48,14.68
+shipping_state,Gujarat,43,13.15
+shipping_state,Uttar Pradesh,36,11.01
+shipping_state,Delhi,25,7.65
+shipping_state,Tamil Nadu,23,7.03
+shipping_state,Kerala,22,6.73
+shipping_state,Karnataka,22,6.73
+shipping_state,Madhya Pradesh,22,6.73
+shipping_state,Rajasthan,13,3.98
+shipping_state,Punjab,13,3.98
+warehouse_origin,Delhi,124,37.92
+warehouse_origin,Mumbai,115,35.17
+warehouse_origin,Bangalore,88,26.91
+order_date_parsed,2024-10-29,6,1.83
+order_date_parsed,2024-10-30,5,1.53
+order_date_parsed,2024-12-10,5,1.53
+order_date_parsed,2024-10-10,5,1.53
+order_date_parsed,2024-10-23,4,1.22
+order_date_parsed,2024-12-18,4,1.22
+order_date_parsed,2024-10-06,4,1.22
+order_date_parsed,2024-10-31,4,1.22
+order_date_parsed,2024-12-22,4,1.22
+order_date_parsed,2024-10-04,4,1.22

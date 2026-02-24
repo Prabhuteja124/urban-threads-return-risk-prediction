@@ -1,0 +1,20 @@
+{
+  "overview": {
+    "rows": 327,
+    "columns": 52,
+    "numeric_columns": 30,
+    "categorical_columns": 21,
+    "missing_values": 0,
+    "target_rate_pct": 55.05,
+    "target_0_count": 147,
+    "target_1_count": 180
+  },
+  "numeric_univariate_rows": 12,
+  "categorical_univariate_rows": 64,
+  "categorical_bivariate_rows": 45,
+  "numeric_bivariate_rows": 12,
+  "target_correlation_rows": 29,
+  "categorical_significance_rows": 10,
+  "risk_segments": 8,
+  "output_dir": "e:\\Urbun Threads\\outputs\\eda"
+}

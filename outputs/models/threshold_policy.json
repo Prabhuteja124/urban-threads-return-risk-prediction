@@ -1,0 +1,22 @@
+{
+  "recommended_threshold": 0.38,
+  "optimize_for": "f1",
+  "inputs": {
+    "min_precision": 0.5,
+    "min_recall": 0.55
+  },
+  "recommendation_bands": {
+    "high_risk": {
+      "probability_min": 0.5800000000000001,
+      "action": "strong_intervention_pre_shipping"
+    },
+    "medium_risk": {
+      "probability_min": 0.38,
+      "action": "light_intervention_pre_shipping"
+    },
+    "low_risk": {
+      "probability_min": 0.0,
+      "action": "standard_fulfillment"
+    }
+  }
+}

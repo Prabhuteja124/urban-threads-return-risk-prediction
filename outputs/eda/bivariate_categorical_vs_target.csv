@@ -1,0 +1,46 @@
+feature,category,return_rate_pct,count
+product_category,Outerwear,80.0,65
+product_category,Dresses,66.67,66
+product_category,Tops,64.18,67
+product_category,Bottoms,39.06,64
+product_category,Accessories,24.62,65
+payment_method,COD,84.44,45
+payment_method,Debit Card,71.67,60
+payment_method,Credit Card,54.55,88
+payment_method,UPI,42.68,82
+payment_method,Wallet,30.77,52
+order_source,Instagram Shop,67.62,105
+order_source,Mobile App,56.48,108
+order_source,Website,42.11,114
+customer_type,New,58.33,252
+customer_type,Returning,44.0,75
+shipping_state,Goa,100.0,1
+shipping_state,Jammu & Kashmir,100.0,1
+shipping_state,Meghalaya,100.0,1
+shipping_state,Gujarat,69.77,43
+shipping_state,Delhi,64.0,25
+shipping_state,Uttar Pradesh,63.89,36
+shipping_state,Telangana,63.64,11
+shipping_state,Tamil Nadu,60.87,23
+shipping_state,Haryana,60.0,10
+shipping_state,West Bengal,58.33,12
+shipping_state,Karnataka,54.55,22
+shipping_state,Andhra Pradesh,54.55,11
+shipping_state,Punjab,53.85,13
+shipping_state,Madhya Pradesh,50.0,22
+shipping_state,Kerala,45.45,22
+shipping_state,Maharashtra,43.75,48
+shipping_state,Rajasthan,38.46,13
+shipping_state,Bihar,25.0,8
+shipping_state,Ladakh,0.0,1
+shipping_state,Himachal Pradesh,0.0,2
+shipping_state,Sikkim,0.0,1
+shipping_state,Uttarakhand,0.0,1
+is_new_customer,1.0,55.42,323
+is_new_customer,0.0,25.0,4
+is_cod_payment,1.0,84.44,45
+is_cod_payment,0.0,50.35,282
+is_high_value_order,1.0,86.25,80
+is_high_value_order,0.0,44.94,247
+is_heavy_discount,1.0,76.32,38
+is_heavy_discount,0.0,52.25,289
